@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/raw/
+data/work/
+vendor-src/
+__pycache__/
+*.tsbuildinfo
+.DS_Store
